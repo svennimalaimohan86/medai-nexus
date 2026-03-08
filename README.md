@@ -96,3 +96,4 @@ Install these from the Extensions panel (Ctrl+Shift+X):
 - **Prettier - Code formatter**
 - **Auto Rename Tag**
 - **Bracket Pair Colorizer**
+# medai-nexus
